@@ -91,19 +91,12 @@ The model is included at `assets/model/best_float32.tflite`.
 
 For clearer results, use a well-lit, focused image with larvae visible and separated.
 
-## 👥 Project Team
+## 🔄 Application Workflow
 
-**Don Mariano Marcos Memorial State University - South La Union Campus**
-College of Computer Science
-
-- Judiel G. Legaspina
-- Renalyn C. Catabay
-- Jessa C. Fajardo
-- Mary Joy K. Madriaga
-- Jerico C. Prado
-- Jan Leigh D. Romero
-
-**Thesis adviser:** Fernan H. Mendoza, DIT
+1. Choose **Scan** to take a photo or **Upload** to select one.
+2. Frame or crop the image so the silkworms are clearly visible.
+3. Review the detections, Healthy and Unhealthy counts, and risk guidance.
+4. Save the scan to view it later in **History**, if needed.
 
 ## 📬 Contact
 
